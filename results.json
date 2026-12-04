@@ -1,0 +1,57 @@
+{
+  "models": {
+    "donor": "Qwen/Qwen2.5-1.5B",
+    "host": "unsloth/Llama-3.2-1B",
+    "swapped_layers": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "intact_host": {
+    "wiki_ppl": 19.815823518507834,
+    "fact_recall": 1.0,
+    "num_test_facts": 68
+  },
+  "zero_training": {
+    "deleted": {
+      "wiki_ppl": 568.3279917063561,
+      "fact_recall": 0.0,
+      "hits": 0
+    },
+    "variance_scale": {
+      "wiki_ppl": 176.63287135224016,
+      "fact_recall": 0.17647058823529413,
+      "hits": 12
+    },
+    "correlation_scale": {
+      "wiki_ppl": 102.3026652581348,
+      "fact_recall": 0.3382352941176471,
+      "hits": 23
+    },
+    "pca_subspace": {
+      "wiki_ppl": 74.89885650846124,
+      "fact_recall": 0.4411764705882353,
+      "hits": 30
+    },
+    "ridge": {
+      "wiki_ppl": 62.324947044840336,
+      "fact_recall": 0.5147058823529411,
+      "hits": 35
+    }
+  },
+  "adapter_calibration": {
+    "static_wikitext": {
+      "wiki_ppl": 39.279415290267366,
+      "fact_recall": 0.7352941176470589,
+      "hits": 50
+    },
+    "on_policy_gkd": {
+      "wiki_ppl": 42.396120295389196,
+      "fact_recall": 0.75,
+      "hits": 51,
+      "adapters_only_recall": 0.10294117647058823
+    }
+  }
+}
