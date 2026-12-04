@@ -1,6 +1,6 @@
 # weight-transplant
 
-This repo contains code for a blog post, **[Weight Transplants with Platonic Alignment](https://rogerclark.org/post/weight-transplant)**.
+This repo contains code for a blog post: **[Weight Transplants with Platonic Alignment](https://rogerclark.org/post/weight-transplant)**.
 
 We transplanted 4 layers worth of MLP blocks (`L6..L9`) from `Qwen/Qwen2.5-1.5B` (width 1536, 8960 neurons, 152k vocab) directly into `unsloth/Llama-3.2-1B` (width 2048, 8192 neurons, 128k vocab), inspired by [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key).
 
